@@ -1,0 +1,32 @@
+# updates.asterune.com: Caddy (HTTPS) in front of the service. Build the image
+# first (`deploy/build.sh`), put secrets in `deploy/.env` (see
+# `.env.example`), then `docker compose up -d`.
+services:
+  caddy:
+    image: docker.io/library/caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - updates
+
+  updates:
+    image: asterune-updates:latest
+    restart: unless-stopped
+    environment:
+      UPDATES_STATS_TOKEN: ${UPDATES_STATS_TOKEN}
+      UPDATES_REFRESH_TOKEN: ${UPDATES_REFRESH_TOKEN}
+      RUST_LOG: info,sqlx=warn,tower_http=warn
+    volumes:
+      - data:/data
+
+volumes:
+  caddy-data:
+  caddy-config:
+  data:

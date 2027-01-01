@@ -1,0 +1,5 @@
+# No access log: a check's address is never written anywhere.
+updates.asterune.com {
+	encode zstd gzip
+	reverse_proxy updates:8080
+}

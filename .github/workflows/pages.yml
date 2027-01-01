@@ -1,0 +1,40 @@
+name: Pages
+
+# The clients' fallback: the same manifests on GitHub Pages
+# (https://asterunelabs.github.io/asterune-updates/channels/<channel>.json),
+# for when updates.asterune.com cannot be reached. Checks there are never
+# counted.
+
+on:
+  push:
+    branches: [main]
+    paths: ["channels/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Lay out the site
+        run: |
+          mkdir -p site
+          cp -r channels site/
+          touch site/.nojekyll
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v5
