@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "channel": "nightly",
+  "issued": "2027-01-02T08:00:03Z",
+  "expires": "2027-01-16T08:00:03Z",
+  "latest": {
+    "version": "27.0.0-nightly.20270102",
+    "commit": "d6ff80e1732f92347960fa6cd9bb5796f6df77c0",
+    "released": "2027-01-02",
+    "notesUrl": "https://github.com/AsteruneLabs/asterune/releases/tag/nightly-20270102",
+    "notes": "Automated nightly build from `d6ff80e1732f92347960fa6cd9bb5796f6df77c0`. Nightly builds are untested; back up your projects before using them.\n\n\n",
+    "targets": {
+      "linux-x86_64": {
+        "full": {
+          "appimage": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/Asterune-Studio-27.0.0-nightly.20270102-linux-x86_64.AppImage",
+            "size": 413247992,
+            "sha256": "200e8dd767a69af963b03557462558430121187c8c4fb889f99dfaeeff021976"
+          },
+          "cli": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/asterune-cli-27.0.0-nightly.20270102-linux-x86_64.tar.zst",
+            "size": 65939594,
+            "sha256": "4f5662ca967d935c7ecfa8267629f5ca32f7c9cd21ffa25801f1cca37e78b05b"
+          },
+          "deb": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/Asterune-Studio-27.0.0-nightly.20270102-linux-x86_64.deb",
+            "size": 370535280,
+            "sha256": "2dd863bcd74fd9d7716a35e31d677641e486e08efe890c0516aad7836a56d19a"
+          },
+          "flatpak": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/Asterune-Studio-27.0.0-nightly.20270102-linux-x86_64.flatpak",
+            "size": 335681816,
+            "sha256": "939c25b9bca2646edcea36320f5b7a1900e4e6d9ba8250d18956d6894646b2ef"
+          },
+          "player-template": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/asterune-player-template-27.0.0-nightly.20270102-linux-x86_64.tar.zst",
+            "size": 96813371,
+            "sha256": "1c9a2e5991c407c8a5b6b5799d5f447f86de856dd5614b0ac6d2404b298b0345"
+          },
+          "rpm": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/Asterune-Studio-27.0.0-nightly.20270102-linux-x86_64.rpm",
+            "size": 446663347,
+            "sha256": "31ad73d562063663297a0128218cbdd961192ebe4e2e6e5cf6f961e55595e786"
+          },
+          "server-template": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/asterune-server-template-27.0.0-nightly.20270102-linux-x86_64.tar.zst",
+            "size": 16797949,
+            "sha256": "3e7248a002083b9963b67a66371f7df4f5c36ea50fc9ff0821897e539534581b"
+          },
+          "tar.gz": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/Asterune-Studio-27.0.0-nightly.20270102-linux-x86_64.tar.gz",
+            "size": 449457332,
+            "sha256": "a282b2066fb7171e77b8d5afd1bc286ea49c36fa18a326b7d257191c806fef08"
+          },
+          "tar.zst": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/Asterune-Studio-27.0.0-nightly.20270102-linux-x86_64.tar.zst",
+            "size": 369426140,
+            "sha256": "25a8a61d399751ec0955727e539376c12175a9890dcd51fc0d94719b83a1d3cc"
+          }
+        },
+        "files": {
+          "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/files-27.0.0-nightly.20270102-linux-x86_64.json",
+          "size": 20021,
+          "sha256": "8c52f9f60b571b69c590b0bdf26057e3c3db73d0d3e368425a8373f2baedaa29"
+        }
+      },
+      "macos-aarch64": {
+        "full": {
+          "app.tar.zst": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/Asterune-Studio-27.0.0-nightly.20270102-macos-aarch64.app.tar.zst",
+            "size": 488173005,
+            "sha256": "3fec5b2298dfd076001d3e3bc0f3c2f4b5ceabcd237b079c723de3b114117fd0"
+          },
+          "cli": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/asterune-cli-27.0.0-nightly.20270102-macos-aarch64.tar.zst",
+            "size": 69513615,
+            "sha256": "692dc1171442ab8977d332a0e0ffcf92ed2e8a2b0696a7b899fb0ab67e52f996"
+          },
+          "dmg": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/Asterune-Studio-27.0.0-nightly.20270102-macos-aarch64.dmg",
+            "size": 546465909,
+            "sha256": "d76f68cbdcdaab060468869f32148ad2b53bceb3149ba51cfbe5fe7bd04c7b82"
+          },
+          "player-template": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/asterune-player-template-27.0.0-nightly.20270102-macos-aarch64.tar.zst",
+            "size": 181764330,
+            "sha256": "ad21770f589bc9d1ca3b61f87c32e5d50ea89191d5f1a616bb7173b601ad8a4c"
+          }
+        },
+        "files": {
+          "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/files-27.0.0-nightly.20270102-macos-aarch64.json",
+          "size": 43183,
+          "sha256": "8b17aacff2546105f39472c7565bd7d7c2938689a3c4d0476ca56ca1ee0f1e7e"
+        }
+      },
+      "macos-x86_64": {
+        "full": {
+          "app.tar.zst": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/Asterune-Studio-27.0.0-nightly.20270102-macos-x86_64.app.tar.zst",
+            "size": 500953621,
+            "sha256": "7a434ff1d8d471de2518bb23ab2480a739b211565a6ce7a295dcb79caaa3d7f7"
+          },
+          "cli": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/asterune-cli-27.0.0-nightly.20270102-macos-x86_64.tar.zst",
+            "size": 70058579,
+            "sha256": "dd8c020b25df26f2993fc0f46c304249ccb2e3f5baeecc5504416935732d6bd0"
+          },
+          "dmg": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/Asterune-Studio-27.0.0-nightly.20270102-macos-x86_64.dmg",
+            "size": 561740211,
+            "sha256": "ffafb74cac1393768306ca29f6f61afe108ef7eeb0c8a124594fd0365fa8dc47"
+          },
+          "player-template": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/asterune-player-template-27.0.0-nightly.20270102-macos-x86_64.tar.zst",
+            "size": 188262953,
+            "sha256": "4a03d36244153f10096e7b1871f92846f2be738e689f841d4bdd629cfb03505f"
+          }
+        },
+        "files": {
+          "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/files-27.0.0-nightly.20270102-macos-x86_64.json",
+          "size": 43173,
+          "sha256": "5d8c2acb57b17a80d0e3dccd4cd96333210808f62b44e2c58d24742eadc167dc"
+        }
+      },
+      "windows-x86_64": {
+        "full": {
+          "cli": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/asterune-cli-27.0.0-nightly.20270102-windows-x86_64.zip",
+            "size": 68340768,
+            "sha256": "de268de92b582fef3ca0112741991cd214a6ccd0cd941c844149dfe9bd66ec3e"
+          },
+          "installer": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/Asterune-Studio-27.0.0-nightly.20270102-windows-x86_64-setup.exe",
+            "size": 366149386,
+            "sha256": "1b13f441929a42a5f3f614f0daab03b1db12273b349fcc839cd5fa48fd7b00bd"
+          },
+          "player-template": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/asterune-player-template-27.0.0-nightly.20270102-windows-x86_64.zip",
+            "size": 187294692,
+            "sha256": "fe55be842cd46f4a9bbbad6d006070b02cc43613613c600553e7166c3d6bf35d"
+          },
+          "server-template": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/asterune-server-template-27.0.0-nightly.20270102-windows-x86_64.zip",
+            "size": 23740248,
+            "sha256": "7295b7b066d878fb342c72a9e4dd944936facf819ff94715b27705be83765353"
+          },
+          "zip": {
+            "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/Asterune-Studio-27.0.0-nightly.20270102-windows-x86_64.zip",
+            "size": 527691627,
+            "sha256": "b627bfe70000bf95c839efafd449a2b5d5a62975d0b49eba14008bfb0b61d12c"
+          }
+        },
+        "files": {
+          "url": "https://github.com/AsteruneLabs/asterune/releases/download/nightly-20270102/files-27.0.0-nightly.20270102-windows-x86_64.json",
+          "size": 20789,
+          "sha256": "7c345922d0832524c996381acceccf3098e0796a8362ea7268bc650d1ba148e2"
+        }
+      }
+    }
+  }
+}
